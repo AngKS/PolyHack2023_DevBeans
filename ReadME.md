@@ -1,4 +1,3 @@
-
 <h1 align="center">Mindful Beans: Serenity in Every Click</h1>
 <!-- add image -->
 <p align="center">
@@ -10,7 +9,7 @@
 
 ## Introduction 
 
-Mindful Beans is a web application that allows users to track their web browsing activities and censor out inapproriate, toxic, harmful contents. The application is designed to help users become more mindful of mental wellness and have a safer browsing experience. The application is built using the { STACK_NAME }.
+Mindful Beans pairs a Chrome extension with a React dashboard to help people understand their browsing habits and filter harmful content. Built for PolyHack 2023.
 
 ## Technologies Used
 - [ReactJS](https://reactjs.org/)
@@ -20,9 +19,9 @@ Mindful Beans is a web application that allows users to track their web browsing
 - [Supabase](https://supabase.io/)
 
 
-## Features
+## Planned metrics
 - [ ] Websites Visited metrics
-- [ ] Most view site contents
+- [ ] Most viewed content
 - [ ] Censored content summary
 - [ ] Censored word frequency
 
@@ -31,10 +30,8 @@ Mindful Beans is a web application that allows users to track their web browsing
 - Pitch Deck - ([link](https://www.canva.com/design/DAFlfsriujw/E5X-lq2XAquADYbNl2DUbg/view?utm_content=DAFlfsriujw&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink))
 
 ## Contributors
-- [Choon Wei](www.github.com/choonwei0214)
-- [Kah Shin](www.github.com/angks)
-- [Kritchanat](www.github.com/kritp03)
+- [Choon Wei](https://github.com/choonwei0214)
+- [Kah Shin](https://github.com/angks)
+- [Kritchanat](https://github.com/kritp03)
 - [Ian](https://www.linkedin.com/in/ianchua0204/)
 - [Ting Xiao](https://github.com/tingxiao88)
-
-
